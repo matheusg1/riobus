@@ -1,0 +1,4942 @@
+[
+    {
+      "route_id": "O0636AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 636,
+      "route_long_name": "Merck - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0805AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 805,
+      "route_long_name": "Terminal Alvorada - Jardim Oceânico",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0497AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 497,
+      "route_long_name": "Penha - Largo do Machado",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2343AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 2343,
+      "route_long_name": "Ribeira - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2305AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 2305,
+      "route_long_name": "Jardim América - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2342AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 2342,
+      "route_long_name": "Bananal - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2344AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 2344,
+      "route_long_name": "Bancários - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0254AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 254,
+      "route_long_name": "Madureira - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0238AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 238,
+      "route_long_name": "Água Santa - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0238AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN238",
+      "route_long_name": "Água Santa - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0247AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 247,
+      "route_long_name": "Camarista Méier - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0249AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 249,
+      "route_long_name": "Água Santa - Carioca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0265AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 265,
+      "route_long_name": "Marechal Hermes - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0265AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN265",
+      "route_long_name": "Marechal Hermes - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0277AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 277,
+      "route_long_name": "Rocha Miranda - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0519AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 519,
+      "route_long_name": "Urca - Copacabana",
+      "route_desc": "LECD54",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0518AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 518,
+      "route_long_name": "Urca - Botafogo",
+      "route_desc": "LECD55",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0915AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 915,
+      "route_long_name": "Bonsucesso - Aeroporto Internacional do RJ",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0232AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 232,
+      "route_long_name": "Lins de Vasconcelos - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0885AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 885,
+      "route_long_name": "Terminal Mato Alto - Santa Cruz",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0550AAPBA",
+      "agency_id": 22004,
+      "route_short_name": "SPB550",
+      "route_long_name": "Tijuquinha - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0831AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "SV831",
+      "route_long_name": "Colônia - Terminal Taquara",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0692AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "SV692",
+      "route_long_name": "Méier - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0232AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN232",
+      "route_long_name": "Lins de Vasconcelos - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0292AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 292,
+      "route_long_name": "Engenho da Rainha - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0765AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 765,
+      "route_long_name": "Mendanha - Terminal Deodoro",
+      "route_desc": "LECD67",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0296AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 296,
+      "route_long_name": "Irajá - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0866AAV0A",
+      "agency_id": 22005,
+      "route_short_name": "SV866",
+      "route_long_name": "Terminal Campo Grande - Terminal Pingo d'Água",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0753AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 753,
+      "route_long_name": "Santa Cruz - Metrô Coelho Neto",
+      "route_desc": "LECD59",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0298AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 298,
+      "route_long_name": "Acari - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0311AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 311,
+      "route_long_name": "Engenheiro Leal - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0803AAP0A",
+      "agency_id": 22005,
+      "route_short_name": "SP803",
+      "route_long_name": "Jabour - Terminal Sulacap",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0312AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 312,
+      "route_long_name": "Olaria - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0313AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 313,
+      "route_long_name": "Penha (Grotão) - Praça Tiradentes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0321AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 321,
+      "route_long_name": "Bancários - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0323AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 323,
+      "route_long_name": "Bananal - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0325AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 325,
+      "route_long_name": "Ribeira - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0326AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 326,
+      "route_long_name": "Bancários - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0327AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 327,
+      "route_long_name": "Ribeira - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0328AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 328,
+      "route_long_name": "Bananal - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0329AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 329,
+      "route_long_name": "Bancários - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0342AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 342,
+      "route_long_name": "Jardim América - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0342AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR342",
+      "route_long_name": "Jardim América - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0349AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 349,
+      "route_long_name": "Rocha Miranda - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0355AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 355,
+      "route_long_name": "Madureira - Praça Tiradentes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0355AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR355",
+      "route_long_name": "Madureira - Praça Tiradentes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0362AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 362,
+      "route_long_name": "Honório Gurgel - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0362AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR362",
+      "route_long_name": "Honório Gurgel - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0378AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 378,
+      "route_long_name": "Marechal Hermes - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0378AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR378",
+      "route_long_name": "Marechal Hermes - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0384AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 384,
+      "route_long_name": "Pavuna - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0385AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 385,
+      "route_long_name": "Village Pavuna - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0324AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN324",
+      "route_long_name": "Ribeira - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0298AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN298",
+      "route_long_name": "Acari - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0399AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 399,
+      "route_long_name": "Pavuna - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0404AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP404",
+      "route_long_name": "Caju - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0455AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 455,
+      "route_long_name": "Méier - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0457AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 457,
+      "route_long_name": "Abolição - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0483AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 483,
+      "route_long_name": "Penha - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0484AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 484,
+      "route_long_name": "Olaria - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0492AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 492,
+      "route_long_name": "Bancários - Prado Júnior",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0386AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 386,
+      "route_long_name": "Anchieta - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0621AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 621,
+      "route_long_name": "Penha - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0622AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 622,
+      "route_long_name": "Penha - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0623AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 623,
+      "route_long_name": "Penha - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0624AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 624,
+      "route_long_name": "Mariópolis - Praça da Bandeira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0625AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 625,
+      "route_long_name": "Olaria - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0627AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 627,
+      "route_long_name": "Inhaúma - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0628AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 628,
+      "route_long_name": "Penha - Nova América",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0629AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 629,
+      "route_long_name": "Irajá - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0630AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 630,
+      "route_long_name": "Penha (IAPI) - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0638AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 638,
+      "route_long_name": "Marechal Hermes - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0639AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 639,
+      "route_long_name": "Jardim América - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0650AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 650,
+      "route_long_name": "Marechal Hermes - Engenho Novo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0665AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 665,
+      "route_long_name": "Pavuna - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0665AAVBA",
+      "agency_id": 22003,
+      "route_short_name": "SVB665",
+      "route_long_name": "Pavuna - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0669AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 669,
+      "route_long_name": "Pavuna - Méier",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0669AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV669",
+      "route_long_name": "Pavuna - Méier",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0679AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 679,
+      "route_long_name": "Grotão - Méier",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0687AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 687,
+      "route_long_name": "Pavuna - Méier",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0688AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 688,
+      "route_long_name": "Méier - Pavuna",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0696AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 696,
+      "route_long_name": "Méier - Praia do Dendê",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0711AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 711,
+      "route_long_name": "Rocha Miranda - Rio Comprido",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0721AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 721,
+      "route_long_name": "Vila Cruzeiro - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0778AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 778,
+      "route_long_name": "Pavuna - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0629AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN629",
+      "route_long_name": "Irajá - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0457AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN457",
+      "route_long_name": "Abolição - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0639AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN639",
+      "route_long_name": "Jardim América - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0901AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 901,
+      "route_long_name": "Bonsucesso - Bananal",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0905AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 905,
+      "route_long_name": "Bonsucesso - Irajá",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0906AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 906,
+      "route_long_name": "Jardim América - Caju",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0606AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV606",
+      "route_long_name": "Engenho de Dentro - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0910AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 910,
+      "route_long_name": "Bananal - Irajá",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0913AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 913,
+      "route_long_name": "Del Castilho - Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0920AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 920,
+      "route_long_name": "Pavuna - Bonsucesso",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0928AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 928,
+      "route_long_name": "Marechal Hermes - Bonsucesso",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0663AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 663,
+      "route_long_name": "Méier - Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0685AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD140",
+      "route_long_name": "Terminal Margaridas - Méier",
+      "route_desc": 685,
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0685AAVBA",
+      "agency_id": 22003,
+      "route_short_name": "LECD141",
+      "route_long_name": "Terminal Margaridas - Méier",
+      "route_desc": "SVB685",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0950AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD144",
+      "route_long_name": "Metrô Vicente de Carvalho - Terminal Margaridas",
+      "route_desc": 950,
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0951AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD145",
+      "route_long_name": "Metrô Vicente de Carvalho - Terminal Margaridas",
+      "route_desc": 951,
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0665AAVAA",
+      "agency_id": 22003,
+      "route_short_name": "LECD147",
+      "route_long_name": "Metrô Pavuna - Saens Peña",
+      "route_desc": "SVA665",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0315AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 315,
+      "route_long_name": "Central - Recreio dos Bandeirantes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0306AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 306,
+      "route_long_name": "Praça Seca - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0338AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 338,
+      "route_long_name": "Taquara - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0341AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 341,
+      "route_long_name": "Taquara - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0343AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 343,
+      "route_long_name": "Jardim Oceânico - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0343AAP0A",
+      "agency_id": 22004,
+      "route_short_name": "SP343",
+      "route_long_name": "Rio das Pedras - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0348AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 348,
+      "route_long_name": "Riocentro - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0363AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 363,
+      "route_long_name": "Vila Valqueire - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0363AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "SV363",
+      "route_long_name": "Vila Valqueire - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0368AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 368,
+      "route_long_name": "Riocentro - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0380AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 380,
+      "route_long_name": "Curicica - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0793AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 793,
+      "route_long_name": "Pavuna - Terminal Sulacap",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0363AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN363",
+      "route_long_name": "Vila Valqueire - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0302AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN302",
+      "route_long_name": "Terminal Gentileza - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0390AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 390,
+      "route_long_name": "Curicica - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0550AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 550,
+      "route_long_name": "Cidade de Deus - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0555AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 555,
+      "route_long_name": "Rio das Pedras - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0557AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 557,
+      "route_long_name": "Rio das Pedras - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0565AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 565,
+      "route_long_name": "Tanque - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0600AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 600,
+      "route_long_name": "Taquara - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0361AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 361,
+      "route_long_name": "Recreio dos Bandeirantes - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "E2111AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2111,
+      "route_long_name": "Praça Seca - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2110AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2110,
+      "route_long_name": "Gardênia Azul - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2112AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2112,
+      "route_long_name": "Taquara - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2114AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2114,
+      "route_long_name": "Freguesia - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2345AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2345,
+      "route_long_name": "Vila Valqueire - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0601AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 601,
+      "route_long_name": "Santa Maria - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0352AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 352,
+      "route_long_name": "Riocentro - Candelária",
+      "route_desc": "via Autódromo",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0607AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 607,
+      "route_long_name": "Cascadura - Rio Comprido",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0610AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 610,
+      "route_long_name": "Del Castilho - Tanque",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0611AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 611,
+      "route_long_name": "Camorim - Del Castilho",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0613AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 613,
+      "route_long_name": "Vargem Grande - Del Castilho",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0613AAPAA",
+      "agency_id": 22004,
+      "route_short_name": "SPA613",
+      "route_long_name": "Riocentro - Del Castilho",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0678AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 678,
+      "route_long_name": "Méier - Vila Valqueire",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0712AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 712,
+      "route_long_name": "Cascadura - Irajá",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0766AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 766,
+      "route_long_name": "Madureira - Freguesia",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0774AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 774,
+      "route_long_name": "Madureira - Jardim América",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0775AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 775,
+      "route_long_name": "Jardim América - Madureira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0829AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 829,
+      "route_long_name": "Gardênia Azul - Freguesia",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0810AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 810,
+      "route_long_name": "Terminal Taquara - Pontal",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0831AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 831,
+      "route_long_name": "Colônia - Terminal Taquara",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0302AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 302,
+      "route_long_name": "Terminal Gentileza - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0565AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN565",
+      "route_long_name": "Tanque - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0844AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 844,
+      "route_long_name": "Jardim Oceânico - Barrinha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0550AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN550",
+      "route_long_name": "Cidade de Deus - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0810AAP0A",
+      "agency_id": 22004,
+      "route_short_name": "SP810",
+      "route_long_name": "Terminal Taquara - Vargem Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0859AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 859,
+      "route_long_name": "Covanca - Largo do Tanque",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0861AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 861,
+      "route_long_name": "Rio das Pedras - Curicica",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0878AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 878,
+      "route_long_name": "Tanque - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0878AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "SV878",
+      "route_long_name": "Tanque - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0636AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN636",
+      "route_long_name": "Merck - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0863AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 863,
+      "route_long_name": "Rio das Pedras - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0862AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 862,
+      "route_long_name": "Rio das Pedras - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0693AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 693,
+      "route_long_name": "Méier - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0692AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 692,
+      "route_long_name": "Méier - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0614AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 614,
+      "route_long_name": "Del Castilho - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0810AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN810",
+      "route_long_name": "Terminal Taquara - Pontal",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0880AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 880,
+      "route_long_name": "Rio das Pedras - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0932AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 932,
+      "route_long_name": "Gardênia Azul - Tanque",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0940AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 940,
+      "route_long_name": "Ramos (Praia) - Madureira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0652AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 652,
+      "route_long_name": "Cascadura - Méier",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0369AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 369,
+      "route_long_name": "Bangu - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0383AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 383,
+      "route_long_name": "Realengo - Praça da República",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0388AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 388,
+      "route_long_name": "Santa Cruz - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0393AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 393,
+      "route_long_name": "Bangu - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0393AAR0A",
+      "agency_id": 22005,
+      "route_short_name": "SR393",
+      "route_long_name": "Bangu - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2307AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2307,
+      "route_long_name": "Jardim 7 de Abril - Carioca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2308AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2308,
+      "route_long_name": "Cosmos - Carioca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2309AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2309,
+      "route_long_name": "Urucânia - Carioca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2310AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2310,
+      "route_long_name": "Bangu - Candelária",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2803AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2803,
+      "route_long_name": "Vila Kennedy - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0900AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 900,
+      "route_long_name": "Taquara - Downtown",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0865AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 865,
+      "route_long_name": "Pau da Fome - Terminal Taquara",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0954AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 954,
+      "route_long_name": "Terminal Taquara - Recreio dos Bandeirantes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0954AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN954",
+      "route_long_name": "Terminal Taquara - Recreio dos Bandeirantes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0393AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN393",
+      "route_long_name": "Bangu - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0300AAR0A",
+      "agency_id": 22005,
+      "route_short_name": "SR300",
+      "route_long_name": "Terminal Sulacap - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0878AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN878",
+      "route_long_name": "Tanque - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "E2336AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2336,
+      "route_long_name": "Campo Grande - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2303AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2303,
+      "route_long_name": "Cesarão - Carioca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2334AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2334,
+      "route_long_name": "Campo Grande - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2335AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2335,
+      "route_long_name": "Santa Cruz - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2337AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2337,
+      "route_long_name": "Santa Cruz - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2339AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2339,
+      "route_long_name": "Campo Grande - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2381AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2381,
+      "route_long_name": "Pedra de Guaratiba - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2383AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2383,
+      "route_long_name": "Sepetiba - Carioca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2802AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2802,
+      "route_long_name": "Santa Cruz - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2804AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2804,
+      "route_long_name": "Bangu - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0731AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 731,
+      "route_long_name": "Campo Grande - Marechal Hermes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0731AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN731",
+      "route_long_name": "Campo Grande - Marechal Hermes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0745AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 745,
+      "route_long_name": "Bangu - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0746AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 746,
+      "route_long_name": "Jabour - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0756AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 756,
+      "route_long_name": "Santa Cruz - Coelho Neto",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0759AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 759,
+      "route_long_name": "Cesarão - Coelho Neto",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0777AAV0A",
+      "agency_id": 22005,
+      "route_short_name": "SV777",
+      "route_long_name": "Padre Miguel - Madureira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0790AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 790,
+      "route_long_name": "Campo Grande - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0794AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 794,
+      "route_long_name": "Bangu - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0801AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 801,
+      "route_long_name": "Bangu - Taquara",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0801AAP0A",
+      "agency_id": 22005,
+      "route_short_name": "SP801",
+      "route_long_name": "Bangu - Terminal Sulacap",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0809AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 809,
+      "route_long_name": "Sagrado Coração - Santa Cruz",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0812AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 812,
+      "route_long_name": "Carobinha - Bangu",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2338AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 2338,
+      "route_long_name": "Terminal Campo Grande - Castelo",
+      "route_desc": "",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0770AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 770,
+      "route_long_name": "Campo Grande - Metrô Coelho Neto",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0771AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 771,
+      "route_long_name": "Campo Grande - Metrô Coelho Neto",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0802AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 802,
+      "route_long_name": "Terminal Campo Grande - Bangu",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0397AAR0A",
+      "agency_id": 22005,
+      "route_short_name": "SR397",
+      "route_long_name": "Terminal Campo Grande - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0397AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN397",
+      "route_long_name": "Terminal Campo Grande - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0790AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN790",
+      "route_long_name": "Campo Grande - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0819AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 819,
+      "route_long_name": "Jardim Bangu - Bangu",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0821AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 821,
+      "route_long_name": "Campo Grande - Corcundinha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0822AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 822,
+      "route_long_name": "Campo Grande - Corcundinha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0825AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 825,
+      "route_long_name": "Campo Grande - Jesuítas",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0830AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 830,
+      "route_long_name": "Pedregoso - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0833AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 833,
+      "route_long_name": "Conjunto Manguariba - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0741AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 741,
+      "route_long_name": "Terminal Sulacap - Bangu",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0743AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 743,
+      "route_long_name": "Terminal Sulacap - Bangu",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0840AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 840,
+      "route_long_name": "São Fernando - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0842AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 842,
+      "route_long_name": "Paciência - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0849AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 849,
+      "route_long_name": "Base Aérea de Santa Cruz - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0851AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 851,
+      "route_long_name": "Campo Grande - Escola Amazonas",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0790AAV0A",
+      "agency_id": 22005,
+      "route_short_name": "SV790",
+      "route_long_name": "Campo Grande - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0918AAP0A",
+      "agency_id": 22005,
+      "route_short_name": "SP918",
+      "route_long_name": "Jardim Violeta - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0794AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN794",
+      "route_long_name": "Jabour - Cascadura",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0869AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 869,
+      "route_long_name": "Santa Margarida - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0807AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 807,
+      "route_long_name": "Jesuítas - Terminal Curral Falso",
+      "route_desc": "LECD87",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0803AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN803",
+      "route_long_name": "Jabour - Taquara",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0803AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 803,
+      "route_long_name": "Jabour - Taquara",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0870AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 870,
+      "route_long_name": "Sepetiba - Santa Cruz",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0835AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 835,
+      "route_long_name": "Largo do Correia - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0837AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 837,
+      "route_long_name": "Terminal Campo Grande - Conjunto da Marinha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0838AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 838,
+      "route_long_name": "Terminal Campo Grande - Terminal Magarça",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0846AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 846,
+      "route_long_name": "Rio da Prata - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0852AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 852,
+      "route_long_name": "Terminal Campo Grande - Pedra de Guaratiba",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0866AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 866,
+      "route_long_name": "Terminal Campo Grande - Pedra de Guaratiba",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0867AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 867,
+      "route_long_name": "Barra de Guaratiba - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0884AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 884,
+      "route_long_name": "Sepetiba - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0884AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN884",
+      "route_long_name": "Sepetiba - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0840AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN840",
+      "route_long_name": "São Fernando - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0867AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN867",
+      "route_long_name": "Barra de Guaratiba - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0892AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 892,
+      "route_long_name": "São Benedito - Santa Cruz",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0893AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 893,
+      "route_long_name": "Jardim Palmares - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0895AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 895,
+      "route_long_name": "Serrinha - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0843AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 843,
+      "route_long_name": "Boa Esperança - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0898AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 898,
+      "route_long_name": "Sepetiba - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0918AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 918,
+      "route_long_name": "Bangu - Bonsucesso",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0926AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 926,
+      "route_long_name": "Senador Camará - Penha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0006AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "006",
+      "route_long_name": "Silvestre - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0107AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 107,
+      "route_long_name": "Central - Urca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0846AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN846",
+      "route_long_name": "Rio da Prata - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0821AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN821",
+      "route_long_name": "Campo Grande - Corcundinha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0872AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 872,
+      "route_long_name": "Praia de Sepetiba - Terminal Mato Alto",
+      "route_desc": "LECD73",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0883AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 883,
+      "route_long_name": "Terminal Mato Alto - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0897AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN897",
+      "route_long_name": "Santa Cruz - Terminal Pingo d'Água",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0201AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 201,
+      "route_long_name": "Santa Alexandrina - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0202AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 202,
+      "route_long_name": "Rio Comprido - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0210AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 210,
+      "route_long_name": "Caju - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0217AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 217,
+      "route_long_name": "Andaraí - Carioca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0220AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 220,
+      "route_long_name": "Usina - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0229AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 229,
+      "route_long_name": "Usina - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0275AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 275,
+      "route_long_name": "Méier - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0836AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 836,
+      "route_long_name": "Rio da Prata - Terminal Campo Grande",
+      "route_desc": "LECD90",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0010AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "010",
+      "route_long_name": "Bairro de Fátima - Central do Brasil",
+      "route_desc": "LECD91",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0854AAAAA",
+      "agency_id": 22005,
+      "route_short_name": 854,
+      "route_long_name": "Terminal Campo Grande - Ilha de Guaratiba",
+      "route_desc": "LECD92",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0834AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 834,
+      "route_long_name": "Terminal Campo Grande - Cabuçu de Baixo",
+      "route_desc": "LECD94",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0409AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 409,
+      "route_long_name": "Saens Peña - Horto",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0410AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 410,
+      "route_long_name": "Saens Peña - Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0415AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 415,
+      "route_long_name": "Usina - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0415AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN415",
+      "route_long_name": "Usina - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0422AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 422,
+      "route_long_name": "Grajaú - Cosme Velho",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0841AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 841,
+      "route_long_name": "Campo Grande - Inhoaíba",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0422AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN422",
+      "route_long_name": "Grajaú - Cosme Velho",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0898AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN898",
+      "route_long_name": "Sepetiba - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0133AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN133",
+      "route_long_name": "Largo do Machado - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0893AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN893",
+      "route_long_name": "Jardim Palmares - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0426AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 426,
+      "route_long_name": "Usina - Jardim de Alah",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0100AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 100,
+      "route_long_name": "General Osório - Central",
+      "route_desc": "Troncal 1",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0864AAP0A",
+      "agency_id": 22005,
+      "route_short_name": "SP864",
+      "route_long_name": "Terminal Campo Grande - Bangu",
+      "route_desc": "LECD122",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0007AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "007",
+      "route_long_name": "Silvestre - Central do Brasil",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0014AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD135",
+      "route_long_name": "Paula Matos - Central do Brasil",
+      "route_desc": "014",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0117AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 117,
+      "route_long_name": "Central - Cosme Velho",
+      "route_desc": "Troncal 7",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0209AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 209,
+      "route_long_name": "Candelária - Caju",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0461AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 461,
+      "route_long_name": "São Cristóvão - Ipanema",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0472AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 472,
+      "route_long_name": "Triagem - Leme",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0473AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 473,
+      "route_long_name": "São Januário - Lido",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0474AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 474,
+      "route_long_name": "Jacaré - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0474AAV0A",
+      "agency_id": 22002,
+      "route_short_name": "SV474",
+      "route_long_name": "Jacaré - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0476AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 476,
+      "route_long_name": "Méier - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0507AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 507,
+      "route_long_name": "Silvestre - Largo do Machado",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0539AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 539,
+      "route_long_name": "Rocinha - Leme",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0583AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 583,
+      "route_long_name": "Cosme Velho - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0584AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 584,
+      "route_long_name": "Cosme Velho - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0603AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 603,
+      "route_long_name": "Usina - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0608AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 608,
+      "route_long_name": "Grajaú - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0626AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 626,
+      "route_long_name": "Saens Peña - Muda",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0498AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 498,
+      "route_long_name": "Circular da Penha - Largo do Machado",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0448AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 448,
+      "route_long_name": "Furnas - São Conrado",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0513AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 513,
+      "route_long_name": "Urca - Botafogo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0474AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN474",
+      "route_long_name": "Méier - Copacabana",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0553AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 553,
+      "route_long_name": "Recreio dos Bandeirantes - Rio Sul",
+      "route_desc": "Integrada 8",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0104AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 104,
+      "route_long_name": "São Conrado - Terminal Gentileza",
+      "route_desc": "Troncal 4",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0335AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 335,
+      "route_long_name": "Cordovil - Tiradentes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0485AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 485,
+      "route_long_name": "Fundão - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0483AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN483",
+      "route_long_name": "Penha - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0766AAP0A",
+      "agency_id": 22004,
+      "route_short_name": "SP766",
+      "route_long_name": "Três Rios - Madureira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0483AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV483",
+      "route_long_name": "General Osório - Penha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0483AAPAA",
+      "agency_id": 22003,
+      "route_short_name": "SPA483",
+      "route_long_name": "Fiocruz - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0483AAPBA",
+      "agency_id": 22003,
+      "route_short_name": "SPB483",
+      "route_long_name": "Parque União - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0922AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV922",
+      "route_long_name": "Tubiacanga - Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0550AAPAA",
+      "agency_id": 22004,
+      "route_short_name": "SPA550",
+      "route_long_name": "Cidade de Deus - Rocinha",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0759AAP0A",
+      "agency_id": 22005,
+      "route_short_name": "SP759",
+      "route_long_name": "Cesarão - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0805AAP0A",
+      "agency_id": 22004,
+      "route_short_name": "SP805",
+      "route_long_name": "Terminal Alvorada - Passarela da Barra",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0987AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 987,
+      "route_long_name": "Gardênia Azul - Pechincha",
+      "route_desc": "LECD43",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0808AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 808,
+      "route_long_name": "Salim - Campo Grande",
+      "route_desc": "LECD44",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0899AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 899,
+      "route_long_name": "Barra de Guaratiba - Terminal Recreio",
+      "route_desc": "LECD45",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0209AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN209",
+      "route_long_name": "Candelária - Caju",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0990AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 990,
+      "route_long_name": "Merck - Joatinga",
+      "route_desc": "LECD42",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0899AAV0A",
+      "agency_id": 22005,
+      "route_short_name": "SV899",
+      "route_long_name": "Barra de Guaratiba - Terminal Recreio",
+      "route_desc": "LECD51",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0645AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 645,
+      "route_long_name": "Terminal Alvorada - Saens Peña",
+      "route_desc": "LECD38",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0901AAVBA",
+      "agency_id": 22003,
+      "route_short_name": "SVB901",
+      "route_long_name": "Bonsucesso - Bananal",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0817AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 817,
+      "route_long_name": "Piabas - Vargem Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0300AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 300,
+      "route_long_name": "Terminal Sulacap - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0552AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 552,
+      "route_long_name": "Terminal Alvorada - Rio Sul",
+      "route_desc": "Integrada 2",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0554AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 554,
+      "route_long_name": "Piabas - Rio Sul",
+      "route_desc": "Integrada 9",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0921AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 921,
+      "route_long_name": "Bancários - Ribeira",
+      "route_desc": "LECD61",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0881AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 881,
+      "route_long_name": "Taquara - Terminal Alvorada",
+      "route_desc": "LECD40",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0371AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 371,
+      "route_long_name": "Praça Seca - Praça Tiradentes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0399AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR399",
+      "route_long_name": "Pavuna - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0388AAR0A",
+      "agency_id": 22005,
+      "route_short_name": "SR388",
+      "route_long_name": "Santa Cruz - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0757AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 757,
+      "route_long_name": "Sepetiba - Coelho Neto",
+      "route_desc": "LECD60",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0397AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 397,
+      "route_long_name": "Terminal Campo Grande - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0847AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 847,
+      "route_long_name": "Rio da Prata - Terminal Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0350AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 350,
+      "route_long_name": "Irajá - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0328AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN328",
+      "route_long_name": "Bananal - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0368AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN368",
+      "route_long_name": "Riocentro - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0880AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN880",
+      "route_long_name": "Rio das Pedras - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0388AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN388",
+      "route_long_name": "Santa Cruz - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0355AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN355",
+      "route_long_name": "Madureira - Praça Tiradentes",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0399AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN399",
+      "route_long_name": "Pavuna - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0783AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 783,
+      "route_long_name": "Terminal Deodoro - Praça Seca",
+      "route_desc": "LECD64",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0788AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 788,
+      "route_long_name": "Terminal Campo Grande - Terminal Deodoro",
+      "route_desc": "LECD68",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0796AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 796,
+      "route_long_name": "Campo Grande - Terminal Deodoro",
+      "route_desc": "LECD69",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0384AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR384",
+      "route_long_name": "Pavuna - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0386AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR386",
+      "route_long_name": "Anchieta - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0861AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN861",
+      "route_long_name": "Rio das Pedras - Curicica",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0497AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN497",
+      "route_long_name": "Penha - Largo do Machado",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0133AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 133,
+      "route_long_name": "Largo do Machado - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0301AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 301,
+      "route_long_name": "Terminal Gentileza - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0328AAR0A",
+      "agency_id": 22003,
+      "route_short_name": "SR328",
+      "route_long_name": "Bananal - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0391AAV0A",
+      "agency_id": 22005,
+      "route_short_name": "SV391",
+      "route_long_name": "Padre Miguel - Praça da República",
+      "route_desc": "LECD62",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0897AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 897,
+      "route_long_name": "Paciência - Terminal Pingo d'Água",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0871AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 871,
+      "route_long_name": "Terminal Pingo d'Água - Cesarão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0624AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN624",
+      "route_long_name": "Mariópolis - Praça da República",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0785AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 785,
+      "route_long_name": "Cascadura - Marechal Hermes",
+      "route_desc": "LECD52",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0653AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 653,
+      "route_long_name": "Terminal Deodoro - Méier",
+      "route_desc": "LECD65",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0764AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 764,
+      "route_long_name": "Catiri - Terminal Deodoro",
+      "route_desc": "LECD66",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0798AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 798,
+      "route_long_name": "Campo Grande - Terminal Deodoro",
+      "route_desc": "LECD70",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0606AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 606,
+      "route_long_name": "Engenho de Dentro - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0600AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN600",
+      "route_long_name": "Taquara - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0104AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN104",
+      "route_long_name": "São Conrado - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0919AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 919,
+      "route_long_name": "Pavuna - Bonsucesso",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0919AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN919",
+      "route_long_name": "Pavuna - Maré",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0885AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN885",
+      "route_long_name": "Terminal Mato Alto - Santa Cruz",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0825AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN825",
+      "route_long_name": "Campo Grande - Jesuítas",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0165AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 165,
+      "route_long_name": "Terminal Gentileza - Cosme Velho",
+      "route_desc": "LECD79",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0161AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 161,
+      "route_long_name": "Terminal Gentileza - Ipanema",
+      "route_desc": "LECD80",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0737AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 737,
+      "route_long_name": "Santíssimo - Cascadura",
+      "route_desc": "LECD83",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0826AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 826,
+      "route_long_name": "Carobinha - Campo Grande",
+      "route_desc": "LECD88",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0007AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "SN007",
+      "route_long_name": "Silvestre - Central",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0895AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN895",
+      "route_long_name": "Serrinha - Campo Grande",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0857AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 857,
+      "route_long_name": "Terminal Campo Grande - Terminal Pingo d'Água",
+      "route_desc": "LECD72",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0857AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN857",
+      "route_long_name": "Terminal Campo Grande - Terminal Pingo D'Água",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0353AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN353",
+      "route_long_name": "Gardênia Azul - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0312AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN312",
+      "route_long_name": "Penha - Candelária",
+      "route_desc": "LECD77",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0795AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP795",
+      "route_long_name": "Pavuna - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0921AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV921",
+      "route_long_name": "Bancários - Ribeira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0353AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 353,
+      "route_long_name": "Gardênia Azul - Terminal Gentileza",
+      "route_desc": "LECD74",
+      "route_type": 700,
+      "route_color": "F14F95",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0265AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP265",
+      "route_long_name": "Marechal Hermes - Terminal Gentileza",
+      "route_desc": "LECD82",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0167AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 167,
+      "route_long_name": "Terminal Gentileza - Urca",
+      "route_desc": "LECD78",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0754AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 754,
+      "route_long_name": "Santa Cruz - Terminal Deodoro",
+      "route_desc": "LECD86",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0855AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 855,
+      "route_long_name": "Terminal Magarça - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0922AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 922,
+      "route_long_name": "Tubiacanga - Terminal Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0779AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 779,
+      "route_long_name": "Metrô Pavuna - Terminal Madureira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0779AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN779",
+      "route_long_name": "Metrô Pavuna - Terminal Madureira",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0863AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "SV863",
+      "route_long_name": "Rio das Pedras - Barra da Tijuca",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0324AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 324,
+      "route_long_name": "Ribeira - Candelária",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0326AAPBA",
+      "agency_id": 22003,
+      "route_short_name": "SPB326",
+      "route_long_name": "Bancários - Terminal Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0324AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP324",
+      "route_long_name": "Ribeira - Terminal Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0328AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP328",
+      "route_long_name": "Bananal - Terminal Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0329AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP329",
+      "route_long_name": "Bancários - Terminal Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0624AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV624",
+      "route_long_name": "Mariópolis - Praça da Bandeira",
+      "route_desc": "LECD36",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0651AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 651,
+      "route_long_name": "Cascadura - Méier",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0616AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 616,
+      "route_long_name": "Del Castilho - Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0786AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 786,
+      "route_long_name": "Terminal Campo Grande - Cascadura",
+      "route_desc": "LECD100",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0961AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 961,
+      "route_long_name": "Rio das Pedras - Recreio dos Bandeirantes",
+      "route_desc": "LECD101",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0894AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 894,
+      "route_long_name": "Terminal Campo Grande - Jardim Moriçaba",
+      "route_desc": "LECD104",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0585AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 585,
+      "route_long_name": "Largo do Machado - Jardim de Alah",
+      "route_desc": "LECD103",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0908AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 908,
+      "route_long_name": "Terminal Deodoro - Bonsucesso",
+      "route_desc": "LECD105",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0908AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN908",
+      "route_long_name": "Terminal Deodoro - Bonsucesso",
+      "route_desc": "LECD107",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0853AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 853,
+      "route_long_name": "Terminal Mato Alto - Terminal Deodoro",
+      "route_desc": "LECD97",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0850AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 850,
+      "route_long_name": "Mendanha - Campo Grande",
+      "route_desc": "LECD95",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0696AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN696",
+      "route_long_name": "Méier - Praia do Dendê",
+      "route_desc": "LECD89",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0856AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 856,
+      "route_long_name": "Capoeira Grande - Terminal Campo Grande",
+      "route_desc": "LECD93",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0908AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV908",
+      "route_long_name": "Terminal Deodoro - Bonsucesso",
+      "route_desc": "LECD106",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0868AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 868,
+      "route_long_name": "Urucânia - Campo Grande",
+      "route_desc": "LECD99",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0853AAV0A",
+      "agency_id": 22005,
+      "route_short_name": "SV853",
+      "route_long_name": "Terminal Mato Alto - Terminal Deodoro",
+      "route_desc": "LECD98",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0383AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN383",
+      "route_long_name": "Realengo - Praça da República",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0389AAP0A",
+      "agency_id": 22005,
+      "route_short_name": "SP389",
+      "route_long_name": "Vila Aliança - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0169AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 169,
+      "route_long_name": "Terminal Gentileza - General Osório",
+      "route_desc": "LECD110",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0780AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 780,
+      "route_long_name": "Metrô Pavuna - Terminal Madureira",
+      "route_desc": "LECD111",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0799AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 799,
+      "route_long_name": "Metrô Pavuna - Bangu",
+      "route_desc": "LECD112",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0917AAV0A",
+      "agency_id": 22003,
+      "route_short_name": "SV917",
+      "route_long_name": "Padre Miguel - Bonsucesso",
+      "route_desc": "LECD114",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0946AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 946,
+      "route_long_name": "Pavuna - Engenho da Rainha",
+      "route_desc": "LECD115",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0975AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 975,
+      "route_long_name": "Madureira - Terminal Fundão",
+      "route_desc": "LECD117",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0979AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 979,
+      "route_long_name": "Terminal Madureira - Terminal Fundão",
+      "route_desc": "LECD118",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0820AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 820,
+      "route_long_name": "Rio da Prata - Terminal Mato Alto",
+      "route_desc": "LECD119",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0864AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 864,
+      "route_long_name": "Terminal Campo Grande - Terminal Sulacap",
+      "route_desc": "LECD121",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0848AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN848",
+      "route_long_name": "Terminal Campo Grande - Monte Santo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0635AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 635,
+      "route_long_name": "Bananal - Saens Peña",
+      "route_desc": "LECD63",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0635AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP635",
+      "route_long_name": "Terminal Fundão - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0848AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 848,
+      "route_long_name": "Terminal Campo Grande - Monte Santo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0649AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD126",
+      "route_long_name": "Méier - Parque Piedade",
+      "route_desc": 649,
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2614AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2614,
+      "route_long_name": "Terminal Alvorada - Metrô Del Castilho",
+      "route_desc": "LECD124",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "E2613AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 2613,
+      "route_long_name": "Riocentro - Metrô Del Castilho",
+      "route_desc": "LECD125",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0925AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 925,
+      "route_long_name": "Bancários - Aeroporto Internacional do RJ",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0109AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD131",
+      "route_long_name": "São Conrado - Terminal Gentileza",
+      "route_desc": 109,
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0456AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD132",
+      "route_long_name": "Norte Shopping - Copacabana",
+      "route_desc": 456,
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0554AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN554",
+      "route_long_name": "Piabas - Metrô Botafogo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "6EC3E6",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0804AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 804,
+      "route_long_name": "Terminal Curral Falso - Campo Grande",
+      "route_desc": "LECD109",
+      "route_type": 700,
+      "route_color": "8330A5",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0917AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 917,
+      "route_long_name": "Padre Miguel - Bonsucesso",
+      "route_desc": "LECD113",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0845AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 845,
+      "route_long_name": "Cantagalo - Terminal Campo Grande",
+      "route_desc": "LECD120",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0239AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 239,
+      "route_long_name": "Água Santa - Passeio",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0791AAA0A",
+      "agency_id": 22005,
+      "route_short_name": 791,
+      "route_long_name": "Padre Miguel - Terminal Deodoro",
+      "route_desc": "LECD123",
+      "route_type": 700,
+      "route_color": "A0662E",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0691AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 691,
+      "route_long_name": "Méier - Terminal Alvorada",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0111AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD134",
+      "route_long_name": "Central do Brasil - Leblon",
+      "route_desc": 111,
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0475AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD133",
+      "route_long_name": "Metrô São Cristóvão - Leblon",
+      "route_desc": 475,
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0416AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 416,
+      "route_long_name": "Saens Peña - Horto",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0157AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD127",
+      "route_long_name": "Gávea - Rodoviária",
+      "route_desc": 157,
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0164AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD136",
+      "route_long_name": "Terminal Gentileza - Leme",
+      "route_desc": 164,
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0853AAN0A",
+      "agency_id": 22005,
+      "route_short_name": "SN853",
+      "route_long_name": "Terminal Mato Alto - Terminal Deodoro",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "FF7600",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0485AAP0A",
+      "agency_id": 22003,
+      "route_short_name": "SP485",
+      "route_long_name": "Cidade Nova - Fundão",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0486AAA0A",
+      "agency_id": 22003,
+      "route_short_name": 486,
+      "route_long_name": "Fundão - General Osório",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0536AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD138",
+      "route_long_name": "Rocinha - Leme",
+      "route_desc": 536,
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0410AAN0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD139",
+      "route_long_name": "Saens Peña - Gávea",
+      "route_desc": "SN410",
+      "route_type": 700,
+      "route_color": "B1B1B1",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": "O0944AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD143",
+      "route_long_name": "Metrô Pavuna - Terminal Margaridas",
+      "route_desc": 944,
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0774AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "LECD142",
+      "route_long_name": "Madureira - Jardim América",
+      "route_desc": "SV774",
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0959AAA0A",
+      "agency_id": 22003,
+      "route_short_name": "LECD146",
+      "route_long_name": "Metrô Vicente de Carvalho - Terminal Margaridas",
+      "route_desc": 959,
+      "route_type": 700,
+      "route_color": "1DA527",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0685AAVAA",
+      "agency_id": 22003,
+      "route_short_name": "LECD148",
+      "route_long_name": "Terminal Margaridas - Méier",
+      "route_desc": "SVA685",
+      "route_type": 700,
+      "route_color": "1B47B9",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0552AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "LECD149",
+      "route_long_name": "Terminal Alvorada - Metrô Botafogo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0805AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN805",
+      "route_long_name": "Terminal Alvorada - Jardim Oceânico",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0162AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 162,
+      "route_long_name": "Terminal Gentileza - Alto Gávea",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0319AAA0A",
+      "agency_id": 22004,
+      "route_short_name": 319,
+      "route_long_name": "Terminal Alvorada - Central do Brasil",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0319AAV0A",
+      "agency_id": 22004,
+      "route_short_name": "SV319",
+      "route_long_name": "Terminal Alvorada - Central do Brasil",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0319AAN0A",
+      "agency_id": 22004,
+      "route_short_name": "SN319",
+      "route_long_name": "Terminal Alvorada - Terminal Gentileza",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0292AAN0A",
+      "agency_id": 22003,
+      "route_short_name": "SN292",
+      "route_long_name": "Engenho da Rainha - Castelo",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0160AAA0A",
+      "agency_id": 22002,
+      "route_short_name": 160,
+      "route_long_name": "Terminal Gentileza - Leblon",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0634AAA0A",
+      "agency_id": 20001,
+      "route_short_name": 634,
+      "route_long_name": "Bananal - Saens Peña",
+      "route_desc": "",
+      "route_type": 700,
+      "route_color": "EA0A2A",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "O0435AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD151",
+      "route_long_name": "Grajaú - Leblon",
+      "route_desc": 435,
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": "O0433AAA0A",
+      "agency_id": 22002,
+      "route_short_name": "LECD150",
+      "route_long_name": "Grajaú - Metrô Siqueira Campos",
+      "route_desc": 433,
+      "route_type": 700,
+      "route_color": "",
+      "route_text_color": ""
+    },
+    {
+      "route_id": 20000101130,
+      "agency_id": 20001,
+      "route_short_name": 10,
+      "route_long_name": "Santa Cruz - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000111110,
+      "agency_id": 20001,
+      "route_short_name": 11,
+      "route_long_name": "Santa Cruz - Terminal Alvorada",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000171110,
+      "agency_id": 20001,
+      "route_short_name": 17,
+      "route_long_name": "Campo Grande - Santa Cruz",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "0B5394",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000181130,
+      "agency_id": 20001,
+      "route_short_name": 18,
+      "route_long_name": "Pontal - Terminal Jardim Oceânico",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000141130,
+      "agency_id": 20001,
+      "route_short_name": 14,
+      "route_long_name": "Santa Eugênia - Terminal Recreio",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "0B5394",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000801110,
+      "agency_id": 20001,
+      "route_short_name": 80,
+      "route_long_name": "Penha - Terminal Gentileza",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "8a1812",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000351110,
+      "agency_id": 20001,
+      "route_short_name": 35,
+      "route_long_name": "Terminal Madureira - Terminal Alvorada",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000411130,
+      "agency_id": 20001,
+      "route_short_name": 41,
+      "route_long_name": "Terminal Madureira - Terminal Recreio",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000421110,
+      "agency_id": 20001,
+      "route_short_name": 42,
+      "route_long_name": "Galeão - Madureira",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000521110,
+      "agency_id": 20001,
+      "route_short_name": 52,
+      "route_long_name": "Terminal Deodoro - Terminal Alvorada",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "6aa84f",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000531130,
+      "agency_id": 20001,
+      "route_short_name": 53,
+      "route_long_name": "Terminal Sulacap - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "6AA84F",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": "20000EXEC1110",
+      "agency_id": 20001,
+      "route_short_name": "ESP01",
+      "route_long_name": "Galeão - Terminal Gentileza",
+      "route_desc": "Direto",
+      "route_type": 200,
+      "route_color": "030478",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000201130,
+      "agency_id": 20001,
+      "route_short_name": 20,
+      "route_long_name": "Santa Cruz - Salvador Allende",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000461130,
+      "agency_id": 20001,
+      "route_short_name": 46,
+      "route_long_name": "Penha - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000151130,
+      "agency_id": 20001,
+      "route_short_name": 15,
+      "route_long_name": "Terminal Curral Falso - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4a86e8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000131130,
+      "agency_id": 20001,
+      "route_short_name": 13,
+      "route_long_name": "Terminal Mato Alto - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000251130,
+      "agency_id": 20001,
+      "route_short_name": 25,
+      "route_long_name": "Terminal Mato Alto - Terminal Alvorada",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000121130,
+      "agency_id": 20001,
+      "route_short_name": 12,
+      "route_long_name": "Terminal Pingo d'Água - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000901110,
+      "agency_id": 20001,
+      "route_short_name": 90,
+      "route_long_name": "Terminal Fundão - Terminal Gentileza",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "8a1812",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000191130,
+      "agency_id": 20001,
+      "route_short_name": 19,
+      "route_long_name": "Terminal Pingo d'Água - Salvador Allende",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000161130,
+      "agency_id": 20001,
+      "route_short_name": 16,
+      "route_long_name": "Magarça - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000601110,
+      "agency_id": 20001,
+      "route_short_name": 60,
+      "route_long_name": "Terminal Deodoro - Terminal Gentileza",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "8a1812",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000611130,
+      "agency_id": 20001,
+      "route_short_name": 61,
+      "route_long_name": "Terminal Deodoro - Terminal Gentileza",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "8a1812",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000221110,
+      "agency_id": 20001,
+      "route_short_name": 22,
+      "route_long_name": "Terminal Alvorada - Terminal Jardim Oceânico",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "4A86E8",
+      "route_text_color": "ffffff"
+    },
+    {
+      "route_id": 20000701110,
+      "agency_id": 20001,
+      "route_short_name": 70,
+      "route_long_name": "Terminal Margaridas - Terminal Gentileza",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "8a1812",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000681130,
+      "agency_id": 20001,
+      "route_short_name": 68,
+      "route_long_name": "Bangu - Terminal Deodoro",
+      "route_desc": "Parador",
+      "route_type": 700,
+      "route_color": "FFBB00",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000731130,
+      "agency_id": 20001,
+      "route_short_name": 73,
+      "route_long_name": "Terminal Margaridas - Terminal Gentileza",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "8a1812",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000511110,
+      "agency_id": 20001,
+      "route_short_name": 51,
+      "route_long_name": "Terminal Deodoro - Terminal Recreio",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "6AA84F",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000281130,
+      "agency_id": 20001,
+      "route_short_name": 28,
+      "route_long_name": "Terminal Pingo d'Água - Terminal Curral Falso",
+      "route_desc": "Parador",
+      "route_type": 700,
+      "route_color": "FFBB00",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000671130,
+      "agency_id": 20001,
+      "route_short_name": 67,
+      "route_long_name": "Terminal Campo Grande - Terminal Deodoro",
+      "route_desc": "Parador",
+      "route_type": 700,
+      "route_color": "FFBB00",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000501110,
+      "agency_id": 20001,
+      "route_short_name": 50,
+      "route_long_name": "Terminal Jardim Oceânico - Terminal Centro Olímpico",
+      "route_desc": "Parador",
+      "route_type": 702,
+      "route_color": "6AA84F",
+      "route_text_color": "FFFFFF"
+    },
+    {
+      "route_id": 20000431130,
+      "agency_id": 20001,
+      "route_short_name": 43,
+      "route_long_name": "Terminal Fundão - Santa Efigênia",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000311140,
+      "agency_id": 20001,
+      "route_short_name": 31,
+      "route_long_name": "Vicente de Carvalho - Terminal Alvorada",
+      "route_desc": "Semidireto",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    },
+    {
+      "route_id": 20000401130,
+      "agency_id": 20001,
+      "route_short_name": 40,
+      "route_long_name": "Terminal Madureira - Terminal Alvorada",
+      "route_desc": "Expresso",
+      "route_type": 702,
+      "route_color": "FF9900",
+      "route_text_color": "000000"
+    }
+  ]

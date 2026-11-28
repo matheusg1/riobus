@@ -2,10 +2,10 @@ import { AfterViewInit, Component, OnDestroy, OnInit } from '@angular/core';
 import * as L from 'leaflet';
 import { GpsService } from '../services/gps/gps.service';
 import { IonSearchbar } from '@ionic/angular/standalone';
-import { Localizacao } from '../models/localizacao.model';
+import { LocalizacaoApiCentralizada } from '../models/localizacaoApiCentralizada.model';
 import { LoadingComponent } from '../loading/loading.component';
 import { CommonModule } from '@angular/common';
-import { interval, startWith, Subscription, switchMap } from 'rxjs';
+import { forkJoin, interval, startWith, Subscription, switchMap } from 'rxjs';
 
 @Component({
   selector: 'app-leaflet-map',
@@ -22,20 +22,20 @@ export class MapComponent implements AfterViewInit, OnInit, OnDestroy {
   private ultimasAtualizacoes: Map<string, number> = new Map();
 
 
-  private todasLocalizacoes: Localizacao[] = [];
-  private localizacoesFiltradas: Localizacao[] = [];
+  private todasLocalizacoes: LocalizacaoApiCentralizada[] = [];
+  private localizacoesFiltradas: LocalizacaoApiCentralizada[] = [];
   private assinaturaAtualizacao!: Subscription;
 
-  readonly INTERVALO_ATUALIZACAO_MS = 10000;
+  readonly INTERVALO_ATUALIZACAO_MS = 50000;
   readonly CENTRO_PADRAO = L.latLng(-22.874935965701876, -43.24541996784035);
   readonly ZOOM_PADRAO = 13;
   readonly URL_TILES = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
 
   isLoading = true;
-  linhaBuscada: string = '';
+  linhasBuscadas: string[] = [];
 
   private readonly iconeOnibus = L.icon({
-    iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Icon-mode-bus-default.svg/1024px-Icon-mode-bus-default.svg.png',
+    iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkdc7eoyo8txn9mVQAAitkBmWuq7jIk1QsPXcAfCAgUMHNCLYxxQ-v9jc&s=10',
     iconSize: [38, 38],
     popupAnchor: [0, -10]
   });
@@ -69,19 +69,27 @@ export class MapComponent implements AfterViewInit, OnInit, OnDestroy {
     setTimeout(() => this.mapa.invalidateSize(), 200);
   }
 
-   private iniciarAtualizacaoPeriodica(): void {
+  private iniciarAtualizacaoPeriodica(): void {
     this.assinaturaAtualizacao = interval(this.INTERVALO_ATUALIZACAO_MS)
       .pipe(
         startWith(0),
-        switchMap(() => this.gpsService.getLocalizacoesOnibus(30))
+        //switchMap(() => this.gpsService.getLocalizacoesOnibus(30))
+        switchMap(() =>
+          forkJoin({
+            brt: this.gpsService.getLocalizacoesBrtGtfs(),
+            onibus: this.gpsService.getLocalizacoesOnibusGtfs(),
+          })
+        )
       )
       .subscribe({
-        next: (dados) => {
-          this.todasLocalizacoes = dados;
+        next: ({ brt, onibus }) => {
+          console.log('sucesso na busca, brt:', brt);
+          this.todasLocalizacoes = [...brt, ...onibus];
+
           this.isLoading = false;
 
-          if (this.linhaBuscada) {
-            this.localizacoesFiltradas = this.filtrarPorLinha(this.todasLocalizacoes, this.linhaBuscada);
+          if (this.linhasBuscadas) {
+            this.localizacoesFiltradas = this.filtrarPorLinha(this.todasLocalizacoes, this.linhasBuscadas);
             this.atualizarMarcadores(this.localizacoesFiltradas);
           }
         },
@@ -129,18 +137,18 @@ export class MapComponent implements AfterViewInit, OnInit, OnDestroy {
 
   onBuscarLinha(evento: any): void {
     const valorBusca = evento.detail.value?.trim();
-    this.linhaBuscada = valorBusca || '';
+    this.linhasBuscadas.push(valorBusca);
     console.log('buscar linha ' + valorBusca)
 
-    if (!this.linhaBuscada) {
+    if (!this.linhasBuscadas) {
       this.localizacoesFiltradas = [];
       this.removerTodosMarcadores();
       return;
     }
 
-    this.localizacoesFiltradas = this.filtrarPorLinha(this.todasLocalizacoes, this.linhaBuscada);
+    this.localizacoesFiltradas = this.filtrarPorLinha(this.todasLocalizacoes, this.linhasBuscadas);
     this.atualizarMarcadores(this.localizacoesFiltradas);
-    this.mapa.zoomOut();
+    this.enquadrarRota(this.localizacoesFiltradas);
     console.log('qtd localizacoes filtradas ' + this.localizacoesFiltradas.length)
   }
 
@@ -148,27 +156,43 @@ export class MapComponent implements AfterViewInit, OnInit, OnDestroy {
     this.limparTodosMarcadores();
   }
 
-  private filtrarPorLinha(localizacoes: Localizacao[], linha: string): Localizacao[] {
-    const filtradas = localizacoes.filter(loc => loc.linha.toUpperCase() === linha.toUpperCase());
-    const ordenadas = filtradas.sort((a, b) => Number(b.datahora) - Number(a.datahora));
+  private enquadrarRota(localizacoes: LocalizacaoApiCentralizada[]): void {
+    if (!localizacoes.length) return;
+
+    const limites = L.latLngBounds(
+      localizacoes.map(loc => L.latLng(loc.latitude, loc.longitude))
+    );
+
+    this.mapa.fitBounds(limites, { padding: [48, 48], maxZoom: 15 });
+  }
+
+  private filtrarPorLinha(localizacoes: LocalizacaoApiCentralizada[], linhas: string[]): LocalizacaoApiCentralizada[] {
+
+    const filtradas = localizacoes.filter(loc =>
+      linhas.some(linha => linha.toUpperCase() === loc.servico.toUpperCase())
+    );
+    console.log('chegou aqui')
+    console.log('chegou aqui')
+    console.log('chegou aqui')
+    const ordenadas = filtradas.sort(
+      (a, b) => new Date(b.datetime).getTime() - new Date(a.datetime).getTime()
+    );
 
     return ordenadas.filter(
-      (loc, index, self) => index === self.findIndex(outro => outro.ordem === loc.ordem)
+      (loc, index, self) => index === self.findIndex(outro => outro.id_veiculo === loc.id_veiculo)
     );
   }
 
-  private atualizarMarcadores(localizacoes: Localizacao[]): void {
-    const ordensAtuais = new Set<string>();
+  private atualizarMarcadores(localizacoes: LocalizacaoApiCentralizada[]): void {
+    const veiculosAtuais = new Set<string>();
 
     localizacoes.forEach(loc => {
-      const ordem = loc.ordem;
-      const lat = parseFloat(loc.latitude.replace(',', '.'));
-      const lng = parseFloat(loc.longitude.replace(',', '.'));
-      const posicaoAtual = L.latLng(lat, lng);
+      const idVeiculo = loc.id_veiculo;
+      const posicaoAtual = L.latLng(loc.latitude, loc.longitude);
 
-      ordensAtuais.add(ordem);
+      veiculosAtuais.add(idVeiculo);
 
-      const marcadorExistente = this.marcadores.get(ordem);
+      const marcadorExistente = this.marcadores.get(idVeiculo);
 
       if (marcadorExistente) {
         marcadorExistente.setLatLng(posicaoAtual);
@@ -178,15 +202,14 @@ export class MapComponent implements AfterViewInit, OnInit, OnDestroy {
           icon: this.iconeOnibus,
         }).addTo(this.mapa).bindPopup(this.gerarPopup(loc));
 
-        this.marcadores.set(ordem, marcador);
+        this.marcadores.set(idVeiculo, marcador);
       }
 
-      this.ultimasPosicoes.set(ordem, posicaoAtual);
-      this.ultimasAtualizacoes.set(ordem, Date.now());
-
+      this.ultimasPosicoes.set(idVeiculo, posicaoAtual);
+      this.ultimasAtualizacoes.set(idVeiculo, Date.now());
     });
 
-    this.removerMarcadoresAntigos(ordensAtuais);
+    this.removerMarcadoresAntigos(veiculosAtuais);
   }
 
   private limparTodosMarcadores(): void {
@@ -221,12 +244,11 @@ export class MapComponent implements AfterViewInit, OnInit, OnDestroy {
     this.ultimasPosicoes.clear();
   }
 
-  private gerarPopup(loc: Localizacao): string {
+  private gerarPopup(loc: LocalizacaoApiCentralizada): string {
     return `<div>
-        <strong>Número:</strong> ${loc.ordem}<br>
-        <strong>Linha:</strong> ${loc.linha}<br>
+        <strong>Número:</strong> ${loc.id_veiculo}<br>
+        <strong>Linha:</strong> ${loc.servico}<br>
         <strong>Velocidade:</strong> ${loc.velocidade} km/h<br>
-      </div>`
-      ;
+      </div>`;
   }
 }
