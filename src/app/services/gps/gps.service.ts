@@ -28,6 +28,20 @@ export class GpsService {
     ])
   );
 
+  private readonly linhasPorNome = new Map<string, string>(
+    (routesJson as RotaGtfs[]).map((rota) => {
+      const nome = String(rota.route_short_name).trim();
+      return [nome.toUpperCase(), nome];
+    })
+  );
+
+  encontrarNomeLinha(termo: string): string | null {
+    const nome = termo.trim().toUpperCase();
+    if (!nome) return null;
+
+    return this.linhasPorNome.get(nome) ?? null;
+  }
+
   constructor(private http: HttpClient) { }
 
   getLocalizacoesOnibus(segundosAtras: number): Observable<LocalizacaoApiCentralizada[]> {

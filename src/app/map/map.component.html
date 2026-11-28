@@ -1,6 +1,25 @@
 <div class="map-container">
   <app-loading *ngIf="isLoading" mensagem="Buscando localizações..."></app-loading>
-  <ion-searchbar class="map-searchbar custom" placeholder="Buscar linha" (ionChange)="onBuscarLinha($event)" (ionClear)="onLimparBusca()"></ion-searchbar>
+  <ion-searchbar class="map-searchbar custom" placeholder="Buscar linha" (ionChange)="onBuscarLinha($event)"
+    (ionClear)="onLimparBusca($event)"></ion-searchbar>
+  <div class="linhas-buttons">
+    <ion-fab-button class="linha-button" *ngFor="let linha of linhasBuscadas" [ngStyle]="estiloLinha(linha)"
+      (click)="onRemoverLinha(linha)">{{linha}}</ion-fab-button>
+  </div>
+  <div class="options-buttons">
+    <ion-fab-button id="botao-opcoes" class="option-button">
+      <ion-icon name="cog"></ion-icon>
+    </ion-fab-button>
+    <ion-popover class="opcoes-lista" trigger="botao-opcoes" triggerAction="click" side="top" alignment="end"
+      reference="trigger" size="auto" [arrow]="false" [dismissOnSelect]="true" [showBackdrop]="false">
+      <ng-template>
+        <ion-list lines="none">
+          <ion-item button="true" detail="false" (click)="onLimparTudo()">Limpar tudo</ion-item>
+          <ion-item button="true" detail="false" (click)="onChangeTiles()">Mudar tema</ion-item>
+        </ion-list>
+      </ng-template>
+    </ion-popover>
+  </div>
   <div class="map-frame">
     <div id="map"></div>
   </div>

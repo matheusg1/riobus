@@ -1,7 +1,11 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
 .map-container {
-  position: relative;
-  width: 100vw;
-  height: 100vh;
+  position: absolute;
+  inset: 0;
   overflow: hidden;
 }
 
@@ -16,18 +20,32 @@
   z-index: 1;
 }
 
+:host ::ng-deep .marcador-seta {
+  background: transparent;
+  border: none;
+}
+
+:host ::ng-deep .marcador-seta .seta {
+  width: 32px;
+  height: 32px;
+  line-height: 0;
+  transform-origin: center center;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45));
+}
+
 ion-searchbar.custom {
   position: absolute;
   top: 10px;
   z-index: 1000;
   
-  --background: #19422d;
-  --color: #fff;
-  --placeholder-color: #fff;
-  --icon-color: #fff;
-  --clear-button-color: #fff;
+  --background: #fff;
+  --color: #1a1a1a;
+  --placeholder-color: #1a1a1a;
+  --icon-color: #F75900;
+  --clear-button-color: #F75900;
 
   --border-radius: 4px;
+  --box-shadow: none;
 }
 
 ion-searchbar.ios.custom {
@@ -35,5 +53,88 @@ ion-searchbar.ios.custom {
 }
 
 ion-searchbar.md.custom {
-  --cancel-button-color: #fff;
+  --cancel-button-color: #1a1a1a;
+}
+
+.linhas-buttons {
+  display: flex;
+  gap: 8px;
+  position: absolute;
+  top: calc(10px + 56px + 8px);
+  left: 10px;
+  z-index: 1000;
+}
+
+.linha-button{
+  --background: #F75900;
+  --background-activated-opacity: 1;
+  --background-focused-opacity: 1;
+  --background-hover-opacity: 1;
+  --color: #fff;
+  --color-activated: #fff;
+  --color-focused: #fff;
+  --color-hover: #fff;
+  --ripple-color: transparent;
+  --box-shadow: none;
+  font-weight: bold;
+}
+
+.options-buttons{
+  position: absolute;
+  right: 10px;
+  bottom: 20px;
+  z-index: 1000;
+}
+
+.option-button {
+  --background: #F75900;
+  --background-activated: #F75900;
+  --background-focused: #F75900;
+  --background-hover: #F75900;
+  --background-activated-opacity: 1;
+  --background-focused-opacity: 1;
+  --background-hover-opacity: 1;
+  --color: #fff;
+  --color-activated: #fff;
+  --color-focused: #fff;
+  --color-hover: #fff;
+  --ripple-color: transparent;
+  --transform: none;
+  --transition: none;
+  --box-shadow: none;
+}
+
+.option-button.ion-activated {
+  --transform: none;
+  --transition: none;
+  --box-shadow: none;
+}
+
+.opcoes-lista {
+  --width: max-content;
+  --min-width: 0;
+  --offset-y: -8px;
+  --background: #fff;
+  --box-shadow: none;
+}
+
+.opcoes-lista ion-list {
+  width: max-content;
+  padding: 4px 0;
+  background: #fff;
+  overflow: hidden;
+}
+
+.opcoes-lista ion-item {
+  --background: #fff;
+  --color: #F75900;
+  --min-height: 44px;
+  width: max-content;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.opcoes-lista ion-item::part(native) {
+  width: max-content;
 }
